@@ -5,12 +5,16 @@
   },
   "build": {
     "development": {
+      "node": "22.23.3",
       "developmentClient": true,
       "distribution": "internal"
     },
     "preview": {
+      "node": "22.23.3",
       "distribution": "internal"
     },
-    "production": {}
+    "production": {
+      "node": "22.23.3"
+    }
   }
 }
