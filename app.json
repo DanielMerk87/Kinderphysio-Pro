@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "KinderPhysio Pro",
+    "slug": "kinderphysio-pro",
+    "version": "0.2.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "de.kinderphysio.pro"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#EAF2F8"
+      },
+      "package": "de.kinderphysio.pro"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "description": "Offline-Wissensbibliothek für pädiatrische Physiotherapie"
+  }
+}

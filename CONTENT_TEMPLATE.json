@@ -1,0 +1,21 @@
+{
+  "id": "eindeutige-id",
+  "title": "Titel",
+  "category": "Themenbereich",
+  "type": "Wissen | Übungsidee | Spielidee | Elternberatung | Therapeutischer Tipp",
+  "age": "Altersbereich",
+  "summary": "Kurze Zusammenfassung",
+  "goals": [
+    "Ziel 1"
+  ],
+  "content": "Fachlicher Hintergrund und Einordnung.",
+  "ideas": [
+    "Konkrete Idee 1"
+  ],
+  "safety": [
+    "Sicherheitshinweis"
+  ],
+  "sources": [
+    "Vollständige Quelle mit Jahr und Link/DOI"
+  ]
+}
